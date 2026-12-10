@@ -1,0 +1,3 @@
+-keep class cl.equiaprende.app.** { *; }
+-keep class io.flutter.** { *; }
+-dontwarn io.flutter.embedding.**
