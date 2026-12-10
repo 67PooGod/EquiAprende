@@ -35,8 +35,19 @@ Los registros se guardan primero en el dispositivo para trabajar en sectores sin
 
 La creación de colegios, docentes y apoderados se administra directamente desde la base de datos en Supabase, sin panel de administración expuesto dentro de la aplicación móvil. Las contraseñas se almacenan cifradas con bcrypt en un esquema privado inaccesible desde el cliente, y la aplicación se comunica únicamente por HTTPS contra una pasarela de servidor sin incluir claves API en el código del dispositivo.
 
+## Capturas de la aplicación
+
+| Acceso por perfil | Panel docente | Catálogo de protocolos |
+| :---: | :---: | :---: |
+| <img src="screenshots/app_login.png" width="220" alt="Pantalla de acceso de EquiAprende"> | <img src="screenshots/app_dashboard.png" width="220" alt="Panel de inicio docente con indicadores"> | <img src="screenshots/app_protocolos.png" width="220" alt="Catálogo de protocolos legales y rutas DUA"> |
+
+| Resumen familiar y avisos | Informes publicados | Calendario de citas |
+| :---: | :---: | :---: |
+| <img src="screenshots/app_apoderado_resumen.png" width="220" alt="Panel familiar de seguimiento y avisos"> | <img src="screenshots/app_apoderado_informes.png" width="220" alt="Informes docentes con confirmación de lectura"> | <img src="screenshots/app_apoderado_calendario.png" width="220" alt="Calendario mensual de citas escolares"> |
+
 ## Estructura del proyecto
 
 - `lib/` contiene la lógica de la aplicación, las pantallas de docentes y apoderados, el almacenamiento local y el cliente de sincronización.
 - `android/` agrupa la configuración nativa de Android y el canal de notificaciones del sistema.
 - `cloud/` guarda el esquema relacional en español, las políticas de aislamiento por colegio y los triggers de Supabase.
+- `screenshots/` reúne las capturas de pantalla mostradas en este documento.
